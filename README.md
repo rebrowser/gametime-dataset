@@ -1,6 +1,6 @@
 # Gametime Last-Minute Tickets & Event Listings Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--26-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-47.5M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/gametime)
+![Updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-47.8M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/gametime)
 
 Daily snapshots of Gametime's last-minute ticket marketplace with events, listings, deal badges, venues, and performers across sports, concerts, and theater.
 
@@ -21,7 +21,7 @@ Per-event ticket listings from Gametime with section, row, seat group, delivery 
 
 
 
-> **47,139,145** total records from 2025-11-16 to 2026-12-20, **up to 30,000** rows in this sample (0.06% of full dataset).
+> **47,424,325** total records from 2025-11-16 to 2026-12-27, **up to 30,000** rows in this sample (0.06% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](event-listings/chart-growth.svg)
@@ -71,11 +71,11 @@ Per-event ticket listings from Gametime with section, row, seat group, delivery 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| great | 6,556,416 | `█████████░░░░░░░░░░░` 45.8% |
-| amazing | 4,845,822 | `███████░░░░░░░░░░░░░` 33.9% |
-| cheapest | 1,929,121 | `███░░░░░░░░░░░░░░░░░` 13.5% |
-| super | 937,625 | `█░░░░░░░░░░░░░░░░░░░` 6.6% |
-| zone | 42,608 | `░░░░░░░░░░░░░░░░░░░░` 0.3% |
+| great | 6,599,248 | `█████████░░░░░░░░░░░` 45.8% |
+| amazing | 4,877,720 | `███████░░░░░░░░░░░░░` 33.9% |
+| cheapest | 1,942,372 | `███░░░░░░░░░░░░░░░░░` 13.5% |
+| super | 945,176 | `█░░░░░░░░░░░░░░░░░░░` 6.6% |
+| zone | 43,103 | `░░░░░░░░░░░░░░░░░░░░` 0.3% |
 
 </details>
 
@@ -91,7 +91,7 @@ Gametime events with category, local/UTC datetime, deal indicators, venue and pe
 
 
 
-> **317,764** total records from 2025-11-16 to 2026-12-20, **up to 30,000** rows in this sample (9.4% of full dataset).
+> **318,437** total records from 2025-11-16 to 2026-12-27, **up to 30,000** rows in this sample (9.4% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](events/chart-growth.svg)
@@ -138,15 +138,15 @@ Gametime events with category, local/UTC datetime, deal indicators, venue and pe
 
 | Value | Count | Share |
 | --- | --- | --- |
-| music | 116,113 | `████████░░░░░░░░░░░░` 40.9% |
-| theater | 79,515 | `██████░░░░░░░░░░░░░░` 28.0% |
-| comedy | 43,507 | `███░░░░░░░░░░░░░░░░░` 15.3% |
+| music | 116,393 | `████████░░░░░░░░░░░░` 40.9% |
+| theater | 79,641 | `██████░░░░░░░░░░░░░░` 28.0% |
+| comedy | 43,662 | `███░░░░░░░░░░░░░░░░░` 15.3% |
 | milb | 10,963 | `█░░░░░░░░░░░░░░░░░░░` 3.9% |
-| cbb | 9,629 | `█░░░░░░░░░░░░░░░░░░░` 3.4% |
+| cbb | 9,636 | `█░░░░░░░░░░░░░░░░░░░` 3.4% |
 | wcbb | 8,046 | `█░░░░░░░░░░░░░░░░░░░` 2.8% |
-| other | 5,599 | `░░░░░░░░░░░░░░░░░░░░` 2.0% |
-| echl | 4,314 | `░░░░░░░░░░░░░░░░░░░░` 1.5% |
-| cbs | 3,387 | `░░░░░░░░░░░░░░░░░░░░` 1.2% |
+| other | 5,611 | `░░░░░░░░░░░░░░░░░░░░` 2.0% |
+| echl | 4,324 | `░░░░░░░░░░░░░░░░░░░░` 1.5% |
+| cbs | 3,401 | `░░░░░░░░░░░░░░░░░░░░` 1.2% |
 | mlb | 3,067 | `░░░░░░░░░░░░░░░░░░░░` 1.1% |
 
 </details>
@@ -163,7 +163,7 @@ Gametime performers with name, abbreviation, slug, category, category group, pri
 
 
 
-> **12,829** total records from 2025-11-16 to 2026-12-20, **1,000** rows in this sample (7.8% of full dataset).
+> **12,833** total records from 2025-11-16 to 2026-12-20, **1,000** rows in this sample (7.8% of full dataset).
 > Exported as a single file, overwritten daily.
 
 ![Data Growth](performers/chart-growth.svg)
@@ -203,7 +203,7 @@ Gametime performers with name, abbreviation, slug, category, category group, pri
 
 | Value | Count | Share |
 | --- | --- | --- |
-| music | 6,622 | `████████████░░░░░░░░` 59.4% |
+| music | 6,626 | `████████████░░░░░░░░` 59.4% |
 | comedy | 974 | `██░░░░░░░░░░░░░░░░░░` 8.7% |
 | cbb | 764 | `█░░░░░░░░░░░░░░░░░░░` 6.9% |
 | wcbb | 646 | `█░░░░░░░░░░░░░░░░░░░` 5.8% |
@@ -298,11 +298,11 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Event Listings
 
 
-[Listings with Deal Badge](https://rebrowser.net/products/datasets/gametime/event-listings/views/listings-with-deal) — 13,787,862 records
+[Listings with Deal Badge](https://rebrowser.net/products/datasets/gametime/event-listings/views/listings-with-deal) — 13,839,644 records
 
 ↳ `[{"field":"deal","op":"isNotEmpty"},{"sort":"priceTotal ASC"}]`
 
-[Instant Delivery Listings](https://rebrowser.net/products/datasets/gametime/event-listings/views/listings-instant-delivery) — 80,239 records
+[Instant Delivery Listings](https://rebrowser.net/products/datasets/gametime/event-listings/views/listings-instant-delivery) — 80,267 records
 
 ↳ `[{"field":"deliveryType","op":"is","value":"instant"},{"sort":"priceTotal ASC"}]`
 
@@ -310,7 +310,7 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 
 ↳ `[{"field":"savingsAmount","op":"gt","value":0},{"sort":"savingsPercent DESC"}]`
 
-[Cheapest Deal Listings](https://rebrowser.net/products/datasets/gametime/event-listings/views/listings-cheapest-deal) — 1,864,236 records
+[Cheapest Deal Listings](https://rebrowser.net/products/datasets/gametime/event-listings/views/listings-cheapest-deal) — 1,870,477 records
 
 ↳ `[{"field":"deal","op":"is","value":"cheapest"},{"sort":"priceTotal ASC"}]`
 
@@ -326,23 +326,23 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Events
 
 
-[Events with Flash Deals](https://rebrowser.net/products/datasets/gametime/events/views/events-with-flash-deals) — 74,910 records
+[Events with Flash Deals](https://rebrowser.net/products/datasets/gametime/events/views/events-with-flash-deals) — 74,738 records
 
 ↳ `[{"field":"flashDealPriceTotal","op":"gt","value":0},{"sort":"datetimeUtc ASC"}]`
 
-[NBA Events](https://rebrowser.net/products/datasets/gametime/events/views/nba-events) — 2,466 records
+[NBA Events](https://rebrowser.net/products/datasets/gametime/events/views/nba-events) — 2,480 records
 
 ↳ `[{"field":"category","op":"is","value":"nba"},{"sort":"datetimeUtc ASC"}]`
 
-[Music & Concert Events](https://rebrowser.net/products/datasets/gametime/events/views/gametime-music-events) — 111,962 records
+[Music & Concert Events](https://rebrowser.net/products/datasets/gametime/events/views/gametime-music-events) — 112,902 records
 
 ↳ `[{"field":"category","op":"is","value":"music"},{"sort":"datetimeUtc ASC"}]`
 
-[Events with Zone Deals](https://rebrowser.net/products/datasets/gametime/events/views/events-with-zone-deals) — 3,723 records
+[Events with Zone Deals](https://rebrowser.net/products/datasets/gametime/events/views/events-with-zone-deals) — 3,733 records
 
 ↳ `[{"field":"zoneDealPriceTotal","op":"gt","value":0},{"sort":"datetimeUtc ASC"}]`
 
-[Events with Exclusive Listings](https://rebrowser.net/products/datasets/gametime/events/views/events-with-exclusives) — 76,592 records
+[Events with Exclusive Listings](https://rebrowser.net/products/datasets/gametime/events/views/events-with-exclusives) — 75,607 records
 
 ↳ `[{"field":"hasExclusives","op":"isTrue"},{"sort":"datetimeUtc ASC"}]`
 
@@ -354,15 +354,15 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Performers
 
 
-[Music Performers](https://rebrowser.net/products/datasets/gametime/performers/views/music-performers) — 6,531 records
+[Music Performers](https://rebrowser.net/products/datasets/gametime/performers/views/music-performers) — 6,539 records
 
 ↳ `[{"field":"category","op":"is","value":"music"},{"sort":"name ASC"}]`
 
-[College Basketball Performers](https://rebrowser.net/products/datasets/gametime/performers/views/cbb-performers) — 760 records
+[College Basketball Performers](https://rebrowser.net/products/datasets/gametime/performers/views/cbb-performers) — 761 records
 
 ↳ `[{"field":"category","op":"is","value":"cbb"},{"sort":"name ASC"}]`
 
-[Theater Performers](https://rebrowser.net/products/datasets/gametime/performers/views/theater-performers) — 607 records
+[Theater Performers](https://rebrowser.net/products/datasets/gametime/performers/views/theater-performers) — 608 records
 
 ↳ `[{"field":"category","op":"is","value":"theater"},{"sort":"name ASC"}]`
 
@@ -382,7 +382,7 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Venues
 
 
-[Venues in California](https://rebrowser.net/products/datasets/gametime/venues/views/venues-california) — 517 records
+[Venues in California](https://rebrowser.net/products/datasets/gametime/venues/views/venues-california) — 518 records
 
 ↳ `[{"field":"state","op":"is","value":"CA"},{"sort":"name ASC"}]`
 
@@ -394,11 +394,11 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 
 ↳ `[{"field":"state","op":"is","value":"NY"},{"sort":"name ASC"}]`
 
-[Venues in Florida](https://rebrowser.net/products/datasets/gametime/venues/views/venues-florida) — 251 records
+[Venues in Florida](https://rebrowser.net/products/datasets/gametime/venues/views/venues-florida) — 252 records
 
 ↳ `[{"field":"state","op":"is","value":"FL"},{"sort":"name ASC"}]`
 
-[Venues in Illinois](https://rebrowser.net/products/datasets/gametime/venues/views/venues-illinois) — 185 records
+[Venues in Illinois](https://rebrowser.net/products/datasets/gametime/venues/views/venues-illinois) — 186 records
 
 ↳ `[{"field":"state","op":"is","value":"IL"},{"sort":"name ASC"}]`
 
