@@ -65,16 +65,17 @@
           rx="1" fill="#22c55eb3" />
   <rect x="773" y="218" width="29" height="22"
           rx="1" fill="#22c55eb3" />
-  
+  <rect x="804" y="237" width="29" height="3"
+          rx="1" fill="#22c55eb3" />
   <!-- line (Total, left axis) -->
-  <polyline points="74,240 105,233 136,225 167,219 198,212 229,206 260,199 291,192 322,185 353,177 384,167 415,158 446,149 477,139 508,131 539,122 570,113 601,103 632,93 663,85 694,76 725,67 756,57 787,50 818,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="74,240 105,233 136,225 167,219 198,212 229,206 260,199 291,192 322,185 353,178 384,167 415,158 446,149 477,140 508,131 539,123 570,114 601,104 632,94 663,85 694,77 725,68 756,58 787,51 818,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   <!-- left y-axis labels (Total) -->
   <text x="52" y="56" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >318k</text>
+           >319k</text>
   <text x="52" y="149" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >257k</text>
+           >258k</text>
   <text x="52" y="240" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
            >196k</text>
